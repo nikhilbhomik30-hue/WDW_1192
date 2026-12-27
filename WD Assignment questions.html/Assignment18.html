@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABC College Admission 2026</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: "Times New Roman", serif;
+            background-color: white;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #202b7d;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        /* Main Section */
+
+        main {
+            width: 80%;
+            margin: auto;
+        }
+
+        h2 {
+            margin-top: 20px;
+        }
+
+        /* Table */
+
+        table {
+            width: 90%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        caption {
+            font-size: 17px;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 5px;
+        }
+
+        th {
+            background-color: #e5e9f3;
+            text-align: center;
+        }
+
+        /* Form */
+
+        fieldset {
+            margin-top: 20px;
+            padding: 12px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 230px;
+            padding: 3px;
+        }
+
+        select {
+            padding: 3px;
+        }
+
+        textarea {
+            width: 80%;
+            height: 60px;
+        }
+
+        input, select, textarea {
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #202b7d;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h1>ABC College Admission 2026</h1>
+    </header>
+
+    <!-- Main Content -->
+
+    <main>
+
+        <!-- Courses and Fees -->
+
+        <section>
+
+            <h2>Courses and Fees</h2>
+
+            <table>
+
+                <caption>Available Courses</caption>
+
+                <tr>
+                    <th>Course</th>
+                    <th>Seats</th>
+                    <th>Fees</th>
+                </tr>
+
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>120</td>
+                    <td>₹90,000</td>
+                </tr>
+
+                <tr>
+                    <td>BCA</td>
+                    <td>60</td>
+                    <td>₹45,000</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Application Form -->
+
+        <section>
+
+            <form>
+
+                <fieldset>
+
+                    <legend>Application Form</legend>
+
+                    <label for="name">Name:</label>
+                    <br>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           required>
+
+                    <br>
+
+                    <label for="email">Email:</label>
+                    <br>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           required>
+
+                    <br>
+
+                    <label for="course">Course:</label>
+                    <br>
+
+                    <select id="course" name="course" required>
+
+                        <option value="B.Tech CSE">B.Tech CSE</option>
+
+                        <option value="BCA">BCA</option>
+
+                    </select>
+
+                    <br>
+
+                    <label for="statement">Statement:</label>
+                    <br>
+
+                    <textarea id="statement"
+                              name="statement"></textarea>
+
+                    <br>
+
+                    <button type="submit">Apply</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        &copy; 2026 ABC College
+    </footer>
+
+</body>
+
+</html>
